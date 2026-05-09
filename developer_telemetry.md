@@ -97,3 +97,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Added caching efficiency telemetry monitoring standard hit/miss ratios, retention durations, and memory cache limits.
 - **Status**: Verified & Logged
 
+### Update #20: docs: detail clean-up steps to avoid component memory leaks
+- **Timestamp**: 2026-05-09T23:10:00 (Simulated)
+- **Details**: Documented event listener cancellation rules, subscription removals, and controller disposal cycles to ensure leak-free runs.
+- **Status**: Verified & Logged
+
