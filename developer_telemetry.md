@@ -87,3 +87,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Documented request quota metrics, service throttle rates, retry timing back-offs, and parallel server connection limits.
 - **Status**: Verified & Logged
 
+### Update #18: docs: record animation timing and layout thread response
+- **Timestamp**: 2026-05-09T23:08:00 (Simulated)
+- **Details**: Recorded hardware-accelerated rendering performance, frame stabilization intervals, and transition delay logs.
+- **Status**: Verified & Logged
+
