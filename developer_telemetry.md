@@ -27,3 +27,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Recorded frame rendering speed and frame drop characteristics during simulated continuous scrolling and multi-layer rendering.
 - **Status**: Verified & Logged
 
+### Update #6: docs: update network payload sizing and transfer metrics
+- **Timestamp**: 2026-05-09T23:56:00 (Simulated)
+- **Details**: Logged data sizes, average compression ratio benchmarks, and overall endpoint bandwidth consumption statistics.
+- **Status**: Verified & Logged
+
