@@ -82,3 +82,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Logged impact evaluation metrics for external script imports, tree-shaking optimization results, and asset budget enforcement.
 - **Status**: Verified & Logged
 
+### Update #17: feat: integrate API endpoint rate limit benchmarks
+- **Timestamp**: 2026-05-09T23:07:00 (Simulated)
+- **Details**: Documented request quota metrics, service throttle rates, retry timing back-offs, and parallel server connection limits.
+- **Status**: Verified & Logged
+
