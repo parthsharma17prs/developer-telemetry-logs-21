@@ -47,3 +47,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Recorded rendering timings comparing manual view updates against optimized multi-threaded component tree re-evaluation.
 - **Status**: Verified & Logged
 
+### Update #10: docs: catalog background job frequency limits and rules
+- **Timestamp**: 2026-05-09T23:00:00 (Simulated)
+- **Details**: Logged background task scheduling rules, sleep/wake cycles, energy-impact profiles, and trigger boundaries.
+- **Status**: Verified & Logged
+
