@@ -7,3 +7,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Initial layout set up for tracking telemetry analytics, benchmark indices, and continuous performance telemetry.
 - **Status**: Verified & Logged
 
+### Update #2: docs: establish benchmark metrics and latency thresholds
+- **Timestamp**: 2026-05-09T23:52:00 (Simulated)
+- **Details**: Added operational definitions for interaction delays, layout paint timings, and UI thread response bounds.
+- **Status**: Verified & Logged
+
