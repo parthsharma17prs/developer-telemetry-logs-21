@@ -57,3 +57,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Added structures for analyzing error density rates, automatic recovery cycles, and crash reporting payloads.
 - **Status**: Verified & Logged
 
+### Update #12: docs: document event-driven state change transitions
+- **Timestamp**: 2026-05-09T23:02:00 (Simulated)
+- **Details**: Documented UI state synchronization intervals, message bus latency, and component-to-component state event propagation.
+- **Status**: Verified & Logged
+
