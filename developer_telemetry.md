@@ -12,3 +12,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Added operational definitions for interaction delays, layout paint timings, and UI thread response bounds.
 - **Status**: Verified & Logged
 
+### Update #3: feat: add CPU utilization metrics recording
+- **Timestamp**: 2026-05-09T23:53:00 (Simulated)
+- **Details**: Configured logger to track processing spikes, layout thread computation cycles, and parallel execution stress indicators.
+- **Status**: Verified & Logged
+
