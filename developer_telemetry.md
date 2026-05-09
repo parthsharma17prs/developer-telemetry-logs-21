@@ -22,3 +22,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Added granular analytics for monitoring active memory foot prints, garbage collection thresholds, and heap allocation.
 - **Status**: Verified & Logged
 
+### Update #5: perf: document frame rate stability logs under heavy rendering
+- **Timestamp**: 2026-05-09T23:55:00 (Simulated)
+- **Details**: Recorded frame rendering speed and frame drop characteristics during simulated continuous scrolling and multi-layer rendering.
+- **Status**: Verified & Logged
+
