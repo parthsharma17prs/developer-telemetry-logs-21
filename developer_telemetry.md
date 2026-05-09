@@ -62,3 +62,8 @@ This file is the primary ledger for tracking fine-grained performance characteri
 - **Details**: Documented UI state synchronization intervals, message bus latency, and component-to-component state event propagation.
 - **Status**: Verified & Logged
 
+### Update #13: perf: audit garbage collection performance markers
+- **Timestamp**: 2026-05-09T23:03:00 (Simulated)
+- **Details**: Recorded GC duration statistics, manual memory cleanup verification, and performance bounds of clean-up sweeps.
+- **Status**: Verified & Logged
+
